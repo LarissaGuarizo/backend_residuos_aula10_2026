@@ -17,7 +17,7 @@
     "start": "node server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "LarissaGuarizo",
   "license": "ISC",
   "type": "commonjs"
 }
