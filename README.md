@@ -56,7 +56,11 @@ Certifique-se de ter instalado em sua máquina:
 ![excluir.png](./excluir.png)
 
 - Atualizar
+
+  
 ![atualizar.png](./residuos_atualizar.png)
+
+
 ## Diagrama de classes
 ![diagrama_residuos.png](./diagrama_residuos.png)
 
