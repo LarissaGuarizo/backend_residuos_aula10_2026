@@ -56,4 +56,4 @@ Certifique-se de ter instalado em sua máquina:
 ![excluir.png](./excluir.png)
 
 ## Diagrama de classes
-![diagrama.png](./diagrama.png)
+![diagrama_residuos.png](./diagrama.png)
